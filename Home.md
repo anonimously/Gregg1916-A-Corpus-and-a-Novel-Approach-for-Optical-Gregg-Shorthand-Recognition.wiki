@@ -17,7 +17,7 @@ The method admits some novelty by assembling methodologies from NLP and CV. The 
 
 The architecture goes as follows:  
 * Feature extractor: a CNN extracts features from images;
-* Decoder: initialized by the extracted features, two RNNs decodes from the forward and the backward direction respectively to yield a forward hypothesis and a backward hypothesis;
+* Sequence Generator: initialized by the extracted features, two RNNs decodes from the forward and the backward direction respectively to yield a forward hypothesis and a backward hypothesis;
 * Word retrieval: combining both hypotheses to retrieve the most promising word from the full vocabulary.  
 
 A more fine-grained technical report will be added soon.
